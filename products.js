@@ -1,3 +1,6 @@
+/* Image links: all product photos and logos load from this base link (your ONLINE repo on GitHub, served by jsDelivr).
+   The repo must contain the folders img/ and logo/. To use another host, change only this line. */
+var ASSET_BASE = "https://cdn.jsdelivr.net/gh/modammadwasif-creator/online@main/";
 /* Products: n = name, c = category, p = price, o = old price, i = photos (files in img/), d = details, f = features, b = badge, por = price on request, vl/v = size or model options */
 var DATA = [{"id":"watch-022","n":"AP Butterfly Lock Watch","c":"Watches","p":1400,"o":2700,"i":["img/p01-1.jpg","img/p01-2.jpg","img/p01-3.jpg","img/p01-4.jpg","img/p01-5.jpg","img/p01-6.jpg"],"d":["Butterfly Lock","New Attractive Colours","Stylish Premium Look"],"f":[],"b":"New Arrival","s":true,"por":false,"vl":null,"v":null,"nw":false},
 {"id":"gadgets-004","n":"20000mAh Fast Charging Power Bank","c":"Gadgets","p":2500,"o":3400,"i":["img/p02-1.jpg"],"d":["HIGH QUALITY 20000mAh POWER BANK","20000mAh Battery Capacity","High Quality Power Bank","Fast Charging Support","Perfect for Daily Use"],"f":[],"b":"Hot Deal","s":true,"por":false,"vl":null,"v":null,"nw":false},
@@ -66,3 +69,5 @@ var DATA = [{"id":"watch-022","n":"AP Butterfly Lock Watch","c":"Watches","p":14
 {"n":"iPhone 13 Pro Max","c":"Burgundy, White, Black, Desert, Sierra Blue"},
 {"n":"iPhone 13 Pro","c":"Burgundy, White, Black, Desert, Sierra Blue"},
 {"n":"iPhone 13 / 14","c":"Burgundy, White, Black, Desert, Navy Blue"}],"nw":true}];
+
+DATA.forEach(function (p) { p.i = p.i.map(function (f) { return /^https?:/.test(f) ? f : ASSET_BASE + f; }); });
