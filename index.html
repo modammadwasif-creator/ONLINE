@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Hunain Online Work</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+
+<div class="announce" id="announce"><span>Dream Big, Shop Smart. Order directly on WhatsApp 03327958719</span><button type="button" id="annClose" aria-label="Close">&times;</button></div>
+<header class="site-header">
+  <div class="header-container">
+    <a href="#top" class="brand" aria-label="Muhammad Hunain Online Work"><img class="brand-logo" src="logo/hunain-logo-transparent.svg" alt="Muhammad Hunain Online Work logo"></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#top">Home</a>
+      <a href="#cats">Categories</a>
+      <a href="#allProducts">Shop</a>
+      <a href="#contact">Contact</a>
+      <a href="#" id="ordersLink">My Orders</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="cart-button" id="openCart" aria-label="Open cart"><span>🛍️</span><span>Cart</span><span class="cart-count" id="cartN">0</span></button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero-section">
+    <div class="hero-content">
+      <span class="hero-tag">WELCOME TO MUHAMMAD HUNAIN</span>
+      <h1>Dream Big. <span>Shop Smart.</span></h1>
+      <p>Watches, Airpods, power banks, clothing and more. Your online shopping partner, order directly on WhatsApp.</p>
+      <div class="hero-buttons">
+        <a href="#allProducts" class="btn btn-primary">Shop All Products</a>
+        <a href="#" id="heroWa" target="_blank" rel="noopener noreferrer" class="btn btn-outline">WhatsApp Order</a>
+      </div>
+      <div class="hero-features">
+        <span>✓ <b id="nProd">49</b>&nbsp;Products</span>
+        <span>✓ All Products Available</span>
+        <span>✓ Easy WhatsApp Orders</span>
+      </div>
+    </div>
+    <div class="hero-decoration"><div class="hero-circle"><img src="logo/hunain-icon.svg" alt="Hunain crown H emblem"></div></div>
+  </section>
+
+  <div class="fx-marquee" aria-hidden="true"><div id="marq"></div></div>
+
+  <section class="fx-section" id="cats">
+    <div class="section-heading"><span class="section-tag">EXPLORE OUR STORE</span><h2>Shop By Category</h2></div>
+    <div class="fx-cats" id="fxCats"></div>
+  </section>
+
+  <section class="fx-section fx-dark fx-ring-section">
+    <div class="section-heading"><span class="section-tag">360° SHOWCASE</span><h2>Spin The Collection</h2></div>
+    <div class="fx-ring-view" id="ringView"><div class="fx-ring" id="ring"></div></div>
+    <p class="fx-hint">Drag to rotate • Tap to open</p>
+  </section>
+
+  <section class="fx-section" id="allProducts">
+    <div class="section-heading"><span class="section-tag">OUR COLLECTION</span><h2>All Products</h2></div>
+    <div class="fx-tools">
+      <input type="search" id="q" placeholder="Search products..." aria-label="Search products" autocomplete="off">
+      <select id="sort" aria-label="Sort products"><option value="">Newest</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="off">Biggest Discount</option><option value="az">Name: A to Z</option></select>
+      <button type="button" class="fx-view" id="viewBtn" data-view="1">Big view</button>
+    </div>
+    <div class="fx-chips" id="chips"></div>
+    <div class="fx-chips sub" id="priceChips"></div>
+    <p class="fx-hint"><span id="count">0</span> products</p>
+    <div class="fx-grid" id="grid"></div>
+  </section>
+
+  <section class="fx-section" id="recentSec" hidden>
+    <div class="section-heading"><span class="section-tag">PICK UP WHERE YOU LEFT</span><h2>Recently Viewed</h2></div>
+    <div class="rail" id="recent"></div>
+  </section>
+
+  <section class="fx-section" id="howto">
+    <div class="section-heading"><span class="section-tag">HOW IT WORKS</span><h2>How To Order</h2></div>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Choose a product</h3><p>Find a product using categories, search or the price filters.</p></div>
+      <div class="step"><b>2</b><h3>Add to cart</h3><p>Pick a size or model and tap Add to Cart. Tap the heart to save a favorite.</p></div>
+      <div class="step"><b>3</b><h3>Name and address</h3><p>Open the cart and enter your name and address. This is optional.</p></div>
+      <div class="step"><b>4</b><h3>Send on WhatsApp</h3><p>Tap Order on WhatsApp and your full order is sent as a message to 03327958719.</p></div>
+    </div>
+  </section>
+
+  <section class="fx-section fx-dark">
+    <div class="section-heading"><span class="section-tag">WHY MUHAMMAD HUNAIN</span><h2>A Better Shopping Experience</h2></div>
+    <div class="benefits-grid">
+      <div class="benefit-card"><span>💬</span><h3>Order on WhatsApp</h3><p>Send your whole cart in one tap to 03327958719.</p></div>
+      <div class="benefit-card"><span>🛍️</span><h3>All Products Available</h3><p>Watches, Airpods, gadgets, clothing and bags in one place.</p></div>
+      <div class="benefit-card"><span>👑</span><h3>Your Online Partner</h3><p>Dream big, shop smart. Ask us anything before you buy.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="footer-container">
+    <div class="footer-brand"><img src="logo/hunain-icon.svg" alt="Hunain emblem"><p>Dream big, shop smart. Your online shopping partner for watches, Airpods, gadgets and fashion.</p></div>
+    <div class="footer-links"><h3>Quick Links</h3><a href="#top">Home</a><a href="#cats">Categories</a><a href="#allProducts">Shop</a></div>
+    <div class="footer-contact"><h3>Contact Us</h3><p>WhatsApp: <a href="#" id="footWa" target="_blank" rel="noopener noreferrer">03327958719</a></p></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Muhammad Hunain. All Rights Reserved.</p><p>ONLINE WORK • SHOP SMART</p></div>
+</footer>
+
+<a class="fab fab-wa" id="floatWa" href="#" target="_blank" rel="noopener noreferrer" aria-label="Message us on WhatsApp">Chat</a>
+<button class="fab fab-top" id="toTop" type="button" aria-label="Back to top" hidden>&uarr;</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="cmpbar" id="cmpbar" hidden><span id="cmpN"></span><button class="fx-btn" type="button" data-cmpgo="1">Compare now</button><button class="ghost" type="button" data-cmpclr="1">Clear</button></div>
+<div class="lightbox" id="lb" hidden><button class="lb-x" type="button" id="lbX" aria-label="Close">&times;</button><button class="lb-nav lb-prev" type="button" id="lbPrev" aria-label="Previous photo">&lsaquo;</button><img id="lbImg" alt=""><button class="lb-nav lb-next" type="button" id="lbNext" aria-label="Next photo">&rsaquo;</button><span class="lb-pos" id="lbPos"></span></div>
+<div id="back" class="back" hidden></div>
+<aside id="sheet" class="sheet" hidden aria-label="Cart">
+  <header><h2>Your Cart</h2><button class="ghost" id="closeCart" type="button">Close</button></header>
+  <div class="lines" id="lines"></div>
+  <footer>
+    <input class="field" id="cName" type="text" placeholder="Your name (optional)" autocomplete="name">
+    <input class="field" id="cAddr" type="text" placeholder="Address (optional)" autocomplete="street-address">
+    <div class="saving" id="saving" hidden></div>
+    <div class="total"><span>Total</span><b id="sheetTotal">Rs. 0</b></div>
+    <div class="cart-tools"><button class="ghost" type="button" data-copy="1">Copy order</button><button class="ghost" type="button" data-clear="1">Clear cart</button></div>
+    <a class="wa-btn" id="orderWa" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">Order on WhatsApp</a>
+  </footer>
+</aside>
+<div id="pm" class="modal" hidden role="dialog" aria-modal="true" aria-label="Product details"><div class="m-box" id="pmBox"></div></div>
+
+<script src="products.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
