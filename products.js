@@ -1,5 +1,5 @@
 /* Image links: all product photos and logos load from this base link (your ONLINE repo on GitHub, served by jsDelivr).
-   The repo must contain the folders img/ and logo/. To use another host, change only this line. */
+   The repo must contain the folder img/ (product photos and logos, pictures only). To use another host, change only this line. */
 var ASSET_BASE = "https://cdn.jsdelivr.net/gh/modammadwasif-creator/online@main/";
 /* Products: n = name, c = category, p = price, o = old price, i = photos (files in img/), d = details, f = features, b = badge, por = price on request, vl/v = size or model options */
 var DATA = [{"id":"watch-022","n":"AP Butterfly Lock Watch","c":"Watches","p":1400,"o":2700,"i":["img/p01-1.jpg","img/p01-2.jpg","img/p01-3.jpg","img/p01-4.jpg","img/p01-5.jpg","img/p01-6.jpg"],"d":["Butterfly Lock","New Attractive Colours","Stylish Premium Look"],"f":[],"b":"New Arrival","s":true,"por":false,"vl":null,"v":null,"nw":false},
