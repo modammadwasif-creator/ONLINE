@@ -258,6 +258,7 @@ document.addEventListener("keydown", function (e) {
   if (e.key === "Escape") { if (!$("lb").hidden) closeLight(); else if (!$("pm").hidden) closeModal(); else sheet(false); }
   if (e.key === "ArrowLeft" || e.key === "ArrowRight") { if (!$("lb").hidden) stepLight(e.key === "ArrowLeft" ? -1 : 1); else if (!$("pm").hidden) { var ab = $(e.key === "ArrowLeft" ? "gPrev" : "gNext"); if (ab) ab.click(); } }
 });
+Array.prototype.forEach.call(document.querySelectorAll("[data-img]"), function (el) { el.src = IMAGES.logos[el.dataset.img]; });
 buildStatic(); load(); chips(); grid(); renderCart(); renderSeen(); cmpBar();
 $("ordersLink").onclick = function (e) { e.preventDefault(); $("mainNav").classList.remove("open"); openOrders(); };
 $("annClose").onclick = function () { $("announce").hidden = true; };
